@@ -1,0 +1,10 @@
+2026-07-07T13:18:25+0000 | INFO     | Job started
+2026-07-07T13:18:25+0000 | INFO     | Args | input=data.csv config=config.yaml output=metrics.json log_file=run.log
+2026-07-07T13:18:25+0000 | INFO     | Config loaded + validated | seed=42 window=5 version=v1
+2026-07-07T13:18:25+0000 | INFO     | Random seed set | seed=42
+2026-07-07T13:18:25+0000 | INFO     | Rows loaded=10000, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-07-07T13:18:25+0000 | INFO     | Rolling mean computed | window=5 | min_periods=1 (expanding for first 4 rows)
+2026-07-07T13:18:25+0000 | INFO     | Signal generated | positive_signals=4902 / 10000
+2026-07-07T13:18:25+0000 | INFO     | Metrics summary | rows_processed=10000 signal_rate=0.4902 latency_ms=43
+2026-07-07T13:18:25+0000 | INFO     | Metrics written to metrics.json
+2026-07-07T13:18:25+0000 | INFO     | Job ended | status=success
