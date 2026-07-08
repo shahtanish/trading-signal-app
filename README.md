@@ -1,8 +1,9 @@
 # MLOps Batch Signal Job 
 
-**Live Demo:** [Live App Link Placeholder](#) *(Will update once deployed)*
+**Live Demo:** [streamlit_app](https://trading-signal-app-by9yyrioc7oh8dwmjlkpkp.streamlit.app/)
 
 > **Note:** This project was developed as part of a technical assessment task for an MLOps internship.
+
 
 ## Overview
 
